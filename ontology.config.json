@@ -1,6 +1,6 @@
 {
   "ontologyPath": "docs/ontology.md",
-  "namespaceUri": "https://ontology.example/coi-baseline#",
+  "namespaceUri": "https://ontology.example/coi-acceptance-r20261210200053#",
   "sections": {
     "required": [
       "Entities",
@@ -17,7 +17,9 @@
   },
   "allowlist": [],
   "bannedAliases": [],
-  "ignorePaths": [],
+  "ignorePaths": [
+    "content/**"
+  ],
   "semanticReview": {
     "enabled": false
   }
